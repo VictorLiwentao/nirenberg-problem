@@ -4,6 +4,8 @@
 
 [Paper (10 pages)](nirenberg.pdf) · [Main theorem in Lean](ProofAtlas/Nirenberg/Original.lean#L33) · [Paper-to-Lean guide](docs/259.md) · [LaTeX](paper.tex) · [BibTeX](citation.bib)
 
+[![Palomar registration](https://data.palomar-registry.org/badges/PALOMAR-2026-12-23-000033.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000033) · [7 named theorems in v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000033&version=1) · [Source `c682eb8`](https://github.com/VictorLiwentao/nirenberg-problem/tree/c682eb806fbb29182489f14d73d5bf422000a5e3) · Statement dependencies: Mathlib only
+
 Which smooth functions $K$ on the unit sphere arise as the Gauss curvature of a metric $e^{2u}g_{\mathrm{round}}$ for some smooth real function $u$? This is the **Nirenberg problem** in fixed coordinates.
 
 Theorem 1.1 gives a spectral criterion. At each level, form a finite symmetric matrix from the spherical harmonic coefficients of $K$, subtract an explicit shift from its largest eigenvalue and take the positive part. These numbers converge to a limit $\beta(K)$.
